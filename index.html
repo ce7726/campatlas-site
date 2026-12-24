@@ -1,21 +1,137 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Camp Atlas — carnet de camping</title>
-<meta name="description" content="Camp Atlas : carte des campings, emplacements et carnet de séjours qui reste sur votre téléphone.">
+<html lang="fr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Camp Atlas&nbsp;: campings, emplacements et carnet de séjours</title>
+<meta name="description" content="Trouvez un camping au Canada ou aux États-Unis, choisissez votre emplacement et gardez le souvenir de vos séjours. En préparation pour iPhone et Android.">
 <meta name="color-scheme" content="light dark">
-<link rel="alternate" hreflang="en" href="/en/">
+<meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111813" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://campatlas.ca/">
+<link rel="alternate" hreflang="fr" href="https://campatlas.ca/">
+<link rel="alternate" hreflang="en" href="https://campatlas.ca/en/">
+<link rel="alternate" hreflang="es" href="https://campatlas.ca/es/">
+<link rel="alternate" hreflang="x-default" href="https://campatlas.ca/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Camp Atlas">
+<meta property="og:title" content="Camp Atlas&nbsp;: campings, emplacements et carnet de séjours">
+<meta property="og:description" content="Trouvez un camping au Canada ou aux États-Unis, choisissez votre emplacement et gardez le souvenir de vos séjours. En préparation pour iPhone et Android.">
+<meta property="og:url" content="https://campatlas.ca/">
+<meta property="og:image" content="https://campatlas.ca/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Camp Atlas">
+<meta property="og:locale" content="fr_CA">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/style.css"></head><body>
-<header><div class="wrap"><a class="brand" href="/"><svg xmlns="http://www.w3.org/2000/svg" class="mark" aria-hidden="true" viewBox="18.85 13.71 82.3 92.58">
-<g transform="translate(9.15 0)"><g fill="currentColor"><circle cx="80.01" cy="90.73" r="3.3"/><circle cx="69.16" cy="96.71" r="3.3"/><circle cx="56.97" cy="98.99" r="3.3"/><circle cx="44.69" cy="97.32" r="3.3"/><circle cx="33.55" cy="91.89" r="3.3"/><circle cx="24.68" cy="83.24" r="3.3"/><circle cx="18.97" cy="72.24" r="3.3"/><circle cx="17" cy="60" r="3.3"/><circle cx="18.97" cy="47.76" r="3.3"/><circle cx="24.68" cy="36.76" r="3.3"/><circle cx="33.55" cy="28.11" r="3.3"/><circle cx="44.69" cy="22.68" r="3.3"/><circle cx="56.97" cy="21.01" r="3.3"/><circle cx="69.16" cy="23.29" r="3.3"/><circle cx="80.01" cy="29.27" r="3.3"/></g><path fill="currentColor" fill-rule="evenodd" d="M66 42 L88 84 H44 Z M66 63.84 L72.6 84 H59.4 Z"/></g>
-</svg><span>Camp Atlas</span></a>
-<nav aria-label="Menu"><a href="/" aria-current="page">Accueil</a><a href="/confidentialite/">Confidentialité</a><a href="/conditions/">Conditions</a><a href="/supprimer-mon-compte/">Supprimer mon compte</a><a href="/contact/">Contact</a><a href="/en/" lang="en" hreflang="en">English</a></nav></div></header>
-<main><div class="wrap">
-<section class="hero"><h1>Camp Atlas</h1><p>Le carnet de camping qui reste sur votre téléphone : trouvez un camping, choisissez votre emplacement, notez vos séjours.</p>
-<a class="btn" href="/confidentialite/">Confidentialité</a><a class="btn alt" href="/supprimer-mon-compte/">Supprimer mon compte</a></section>
-<div class="cards"><div class="card"><h2>Votre carnet est à vous</h2><p>Séjours, notes, photos, personnes présentes : rien ne quitte votre téléphone, sauf ce que vous choisissez de partager.</p></div>
-<div class="card"><h2>Privé par défaut</h2><p>Chaque rubrique d’un séjour est « Privé », « Mon groupe » ou « Public ». « Qui était là » n’est jamais public.</p></div>
-<div class="card"><h2>Compte facultatif</h2><p>Sans compte, rien n’est envoyé à notre serveur. Pas de publicité, pas d’outil de mesure d’audience, pas de suivi.</p></div></div>
-<p>Questions, demande de renseignements personnels ou signalement : <a href="/contact/">écrivez-nous</a>.</p></div></main>
-<footer><div class="wrap"><a href="/confidentialite/">Confidentialité</a><a href="/conditions/">Conditions</a><a href="/supprimer-mon-compte/">Supprimer mon compte</a><a href="/contact/">Contact</a><p>Camp Atlas · les cartes et fiches viennent de sources ouvertes (OpenStreetMap et autres), voir « À propos et licences » dans l’app.</p></div></footer>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/polices/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/polices/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head><body class="page-accueil">
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete"><div class="cadre entete-rang">
+<a class="marque" href="/"><svg xmlns="http://www.w3.org/2000/svg" class="marque-logo" aria-hidden="true" viewBox="18.85 13.71 82.3 92.58"><g transform="translate(9.15 0)"><g fill="currentColor"><circle cx="80.01" cy="90.73" r="3.3"/><circle cx="69.16" cy="96.71" r="3.3"/><circle cx="56.97" cy="98.99" r="3.3"/><circle cx="44.69" cy="97.32" r="3.3"/><circle cx="33.55" cy="91.89" r="3.3"/><circle cx="24.68" cy="83.24" r="3.3"/><circle cx="18.97" cy="72.24" r="3.3"/><circle cx="17" cy="60" r="3.3"/><circle cx="18.97" cy="47.76" r="3.3"/><circle cx="24.68" cy="36.76" r="3.3"/><circle cx="33.55" cy="28.11" r="3.3"/><circle cx="44.69" cy="22.68" r="3.3"/><circle cx="56.97" cy="21.01" r="3.3"/><circle cx="69.16" cy="23.29" r="3.3"/><circle cx="80.01" cy="29.27" r="3.3"/></g><path fill="currentColor" fill-rule="evenodd" d="M66 42 L88 84 H44 Z M66 63.84 L72.6 84 H59.4 Z"/></g></svg><span class="marque-nom">Camp Atlas</span></a>
+<nav class="menu-large" aria-label="Menu principal"><a href="/" aria-current="page">Accueil</a><a href="/fonctionnalites/">Fonctionnalités</a><a href="/aide/">Aide</a><a href="/sources/">Sources</a><a href="/confidentialite/">Confidentialité</a><a href="/contact/">Contact</a></nav>
+<nav class="langues langues-large" aria-label="Langue"><span class="langue-actuelle" aria-current="true">Français</span><a href="/en/" lang="en" hreflang="en">English</a><a href="/es/" lang="es" hreflang="es">Español</a></nav>
+<details class="menu-mobile"><summary><span class="menu-mobile-traits" aria-hidden="true"></span>Menu</summary>
+<div class="menu-mobile-panneau"><nav aria-label="Menu principal"><a href="/" aria-current="page">Accueil</a><a href="/fonctionnalites/">Fonctionnalités</a><a href="/aide/">Aide</a><a href="/sources/">Sources</a><a href="/confidentialite/">Confidentialité</a><a href="/contact/">Contact</a></nav>
+<nav class="langues" aria-label="Langue"><span class="langue-actuelle" aria-current="true">Français</span><a href="/en/" lang="en" hreflang="en">English</a><a href="/es/" lang="es" hreflang="es">Español</a></nav></div></details>
+</div></header>
+<main id="contenu">
+<section class="hero">
+<figure class="photo hero-photo"><img src="/images/tente-aube-2000.webp" srcset="/images/tente-aube-480.webp 480w, /images/tente-aube-800.webp 800w, /images/tente-aube-1200.webp 1200w, /images/tente-aube-1600.webp 1600w, /images/tente-aube-2000.webp 2000w" sizes="100vw" alt="Une tente verte sur un rocher plat au bord d’un lac calme à l’aube, avec de la brume sur l’eau et la forêt boréale autour." width="2000" height="1125" fetchpriority="high" decoding="async"></figure>
+<div class="cadre hero-cadre"><div class="hero-texte">
+<p class="surtitre">Canada et États-Unis</p>
+<h1>Trouvez un camping.<br>Choisissez votre emplacement.<br>Gardez vos souvenirs.</h1>
+<p class="chapeau">Plus de 55&nbsp;000 campings, et un carnet de séjours qui reste sur votre téléphone.</p>
+<p class="etat">L’application est en préparation pour iPhone et Android.</p>
+<p class="actions"><a class="bouton" href="/fonctionnalites/">Toutes les fonctions</a></p>
+</div></div>
+</section>
+
+<section class="section piliers"><div class="cadre">
+<article class="pilier">
+<div class="pilier-texte"><span class="picto picto-sapin" aria-hidden="true"></span>
+<h2>Trouvez</h2>
+<p>Une carte, une recherche et des filtres pour trouver où camper.</p></div>
+<div class="scene"><figure class="photo polaroid"><img src="/images/sentier-800.webp" srcset="/images/sentier-480.webp 480w, /images/sentier-800.webp 800w" sizes="(min-width: 62rem) 26rem, 40vw" alt="Un sentier de terre traverse la forêt et descend vers un lac, dans la lumière de fin de journée." width="800" height="533" loading="lazy" decoding="async"></figure><figure class="telephone"><img src="/captures/fr/explorer-carte.webp" srcset="/ecrans/fr/explorer-carte-480-8572f642.webp 480w, /captures/fr/explorer-carte.webp 780w" sizes="(min-width: 62rem) 14rem, 36vw" alt="L’onglet Explorer en carte&nbsp;: le Québec et ses environs couverts de pastilles qui regroupent les campings, avec les boutons Ma position et Campings autour de moi." width="780" height="1688" loading="lazy" decoding="async"></figure></div>
+</article>
+<article class="pilier">
+<div class="pilier-texte"><span class="picto picto-tente" aria-hidden="true"></span>
+<h2>Choisissez</h2>
+<p>Le plan du camping, et ce que des campeurs disent de chaque emplacement.</p></div>
+<div class="scene"><figure class="photo polaroid"><img src="/images/emplacement-800.webp" srcset="/images/emplacement-480.webp 480w, /images/emplacement-800.webp 800w" sizes="(min-width: 62rem) 26rem, 40vw" alt="Un emplacement de camping vide en forêt&nbsp;: une table de pique-nique, un rond de feu et une surface de gravier entourée d’arbres." width="800" height="533" loading="lazy" decoding="async"></figure><figure class="telephone"><img src="/captures/fr/fiche-emplacement.webp" srcset="/ecrans/fr/fiche-emplacement-480-bac714cd.webp 480w, /captures/fr/fiche-emplacement.webp 780w" sizes="(min-width: 62rem) 14rem, 36vw" alt="La fiche de l’emplacement 104 du Crane Flat Campground&nbsp;: photo, ombre partielle, aucune électricité, longueur maximale de 6,1 m, feu permis et animaux admis." width="780" height="1688" loading="lazy" decoding="async"></figure></div>
+</article>
+<article class="pilier">
+<div class="pilier-texte"><span class="picto picto-feu" aria-hidden="true"></span>
+<h2>Gardez</h2>
+<p>Vos séjours, vos photos et vos notes, dans un carnet à vous.</p></div>
+<div class="scene"><figure class="photo polaroid"><img src="/images/journal-800.webp" srcset="/images/journal-480.webp 480w, /images/journal-800.webp 800w" sizes="(min-width: 62rem) 26rem, 40vw" alt="Un carnet ouvert sur une table de bois, entouré de photos instantanées de lacs, d’une tasse de café, d’une boussole et de cocottes de pin." width="800" height="538" loading="lazy" decoding="async"></figure><figure class="telephone"><img src="/captures/fr/carnet.webp" srcset="/ecrans/fr/carnet-480-0f598ef3.webp 480w, /captures/fr/carnet.webp 780w" sizes="(min-width: 62rem) 14rem, 36vw" alt="L’onglet Carnet&nbsp;: un séjour à venir à Mistagance, puis des séjours passés à Crane Flat et au Lac-Two Jack, avec les dates et les numéros d’emplacement." width="780" height="1688" loading="lazy" decoding="async"></figure></div>
+</article>
+</div></section>
+
+<section class="section chiffres relief"><div class="cadre">
+<ul class="tuiles">
+<li class="tuile"><strong class="tuile-valeur">Plus de 55&nbsp;000</strong> <span class="tuile-libelle">campings au Canada et aux États-Unis</span></li>
+<li class="tuile"><strong class="tuile-valeur">Plus de 160&nbsp;000</strong> <span class="tuile-libelle">emplacements inscrits, surtout dans les campings fédéraux</span></li>
+<li class="tuile"><strong class="tuile-valeur">3</strong> <span class="tuile-libelle">langues&nbsp;: français, anglais, espagnol</span></li>
+</ul>
+</div></section>
+
+<div class="bande"><figure class="photo bande-photo"><img src="/images/canoe-1024.webp" srcset="/images/canoe-480.webp 480w, /images/canoe-800.webp 800w, /images/canoe-1024.webp 1024w" sizes="(min-width: 82rem) 76rem, (min-width: 48rem) 100vw, 68vw" alt="Un canot de bois posé sur un rocher au bord d’un lac calme, au lever du soleil, avec une tente sous les pins." width="1024" height="688" loading="lazy" decoding="async"></figure></div>
+
+<section class="section apercu"><div class="cadre">
+<div class="apercu-texte"><h2>Un aperçu</h2>
+<p class="chapeau">Une fiche de camping, le plan d’un camping et un séjour du carnet.</p></div>
+<div class="telephones" role="group" tabindex="0" aria-label="Un aperçu"><figure class="telephone"><img src="/captures/fr/fiche-camping.webp" srcset="/ecrans/fr/fiche-camping-480-87025a46.webp 480w, /captures/fr/fiche-camping.webp 780w" sizes="(min-width: 48rem) 15rem, 60vw" alt="La fiche du Crane Flat Campground, à Yosemite&nbsp;: photo créditée au NPS, 148 emplacements, itinéraire, téléphone et bouton pour réserver sur le site officiel." width="780" height="1688" loading="lazy" decoding="async"></figure><figure class="telephone"><img src="/captures/fr/plan-camping.webp" srcset="/ecrans/fr/plan-camping-480-f479e2e5.webp 480w, /captures/fr/plan-camping.webp 780w" sizes="(min-width: 48rem) 15rem, 60vw" alt="Le plan du camping Mistagance, avec ses emplacements numérotés B12, B14, B15, B16 et suivants, un point d’eau potable et la légende des repères." width="780" height="1688" loading="lazy" decoding="async"></figure><figure class="telephone"><img src="/captures/fr/sejour.webp" srcset="/ecrans/fr/sejour-480-b282da8a.webp 480w, /captures/fr/sejour.webp 780w" sizes="(min-width: 48rem) 15rem, 60vw" alt="La page d’un séjour à Mistagance, emplacement B16&nbsp;: 2 nuits, la mention que ce séjour reste privé et la liste des points positifs." width="780" height="1688" loading="lazy" decoding="async"></figure></div>
+<p class="actions"><a class="bouton" href="/fonctionnalites/">Toutes les fonctions</a></p>
+</div></section>
+
+<section class="soir">
+<figure class="photo soir-photo"><img src="/images/feu-de-camp-1600.webp" srcset="/images/feu-de-camp-480.webp 480w, /images/feu-de-camp-800.webp 800w, /images/feu-de-camp-1200.webp 1200w, /images/feu-de-camp-1600.webp 1600w" sizes="(min-width: 62rem) 75rem, 68vw" alt="Au crépuscule, un feu brûle dans un rond de métal devant deux chaises de camping vides et une tente, en forêt." width="1600" height="900" loading="lazy" decoding="async"></figure>
+<div class="cadre soir-cadre"><div class="soir-texte">
+<h2>Votre carnet est à vous</h2>
+<p class="chapeau">Il reste sur votre téléphone. Rien n’en sort, sauf ce que vous choisissez de partager.</p>
+<ul class="points"><li><h3>Privé par défaut</h3><p>Le partage d’un séjour se règle section par section&nbsp;: Privé, Mon groupe ou Public.</p></li>
+<li><h3>Compte facultatif</h3><p>Sans compte, rien de votre carnet n’est envoyé à notre service en ligne.</p></li>
+<li><h3>Ni publicité ni suivi</h3><p>Nous ne vendons pas vos données.</p></li></ul>
+<p class="actions"><a class="bouton bouton-braise" href="/confidentialite/">Politique de confidentialité</a></p>
+</div></div>
+</section>
+
+<section class="section faq"><div class="cadre cadre-etroit">
+<h2>Questions fréquentes</h2>
+<div class="questions"><details class="question"><summary>L’application est-elle disponible&nbsp;?</summary><div class="reponse"><p>Pas encore. Elle est en préparation pour iPhone et Android.</p></div></details>
+<details class="question"><summary>Faut-il créer un compte&nbsp;?</summary><div class="reponse"><p>Non. Sans compte, vous cherchez des campings et tenez votre carnet sur votre téléphone.</p></div></details>
+<details class="question"><summary>Peut-on réserver dans l’application&nbsp;?</summary><div class="reponse"><p>Non. Quand le lien est connu, la fiche du camping mène à la page de réservation officielle.</p></div></details></div>
+<p class="actions"><a class="lien-fleche" href="/aide/">Toutes les questions</a></p>
+</div></section>
+
+<section class="section relief"><div class="cadre cartes">
+<article class="carte">
+<figure class="photo carte-photo"><img src="/images/lake-1024.webp" srcset="/images/lake-480.webp 480w, /images/lake-800.webp 800w, /images/lake-1024.webp 1024w" sizes="(min-width: 48rem) 36rem, 68vw" alt="Une tente verte sur une plateforme de bois au bord d’un lac, au coucher du soleil, avec de la brume sur l’eau." width="1024" height="688" loading="lazy" decoding="async"></figure>
+<div class="carte-texte"><h2>D’où viennent les données</h2>
+<p>De sources ouvertes, comme OpenStreetMap et Parcs Canada. Elles peuvent être inexactes&nbsp;: vérifiez auprès du camping.</p>
+<p><a class="lien-fleche" href="/sources/">Sources et licences</a></p></div>
+</article>
+<article class="carte">
+<figure class="photo carte-photo"><img src="/images/cafe-matin-800.webp" srcset="/images/cafe-matin-480.webp 480w, /images/cafe-matin-800.webp 800w" sizes="(min-width: 48rem) 36rem, 68vw" alt="Une tasse émaillée verte fumante à côté d’une cafetière sur un réchaud, posées sur une table de pique-nique en forêt." width="800" height="533" loading="lazy" decoding="async"></figure>
+<div class="carte-texte"><h2>Nous écrire</h2>
+<p>Une question, ou une erreur à signaler&nbsp;?</p>
+<p><a class="lien-fleche" href="/contact/">Page Contact</a></p></div>
+</article>
+</div></section>
+</main>
+<footer class="pied"><div class="cadre pied-grille">
+<div class="pied-marque"><a class="marque" href="/"><svg xmlns="http://www.w3.org/2000/svg" class="marque-logo" aria-hidden="true" viewBox="18.85 13.71 82.3 92.58"><g transform="translate(9.15 0)"><g fill="currentColor"><circle cx="80.01" cy="90.73" r="3.3"/><circle cx="69.16" cy="96.71" r="3.3"/><circle cx="56.97" cy="98.99" r="3.3"/><circle cx="44.69" cy="97.32" r="3.3"/><circle cx="33.55" cy="91.89" r="3.3"/><circle cx="24.68" cy="83.24" r="3.3"/><circle cx="18.97" cy="72.24" r="3.3"/><circle cx="17" cy="60" r="3.3"/><circle cx="18.97" cy="47.76" r="3.3"/><circle cx="24.68" cy="36.76" r="3.3"/><circle cx="33.55" cy="28.11" r="3.3"/><circle cx="44.69" cy="22.68" r="3.3"/><circle cx="56.97" cy="21.01" r="3.3"/><circle cx="69.16" cy="23.29" r="3.3"/><circle cx="80.01" cy="29.27" r="3.3"/></g><path fill="currentColor" fill-rule="evenodd" d="M66 42 L88 84 H44 Z M66 63.84 L72.6 84 H59.4 Z"/></g></svg><span class="marque-nom">Camp Atlas</span></a>
+<p>Trouvez un camping, choisissez votre emplacement, gardez le souvenir de vos séjours.</p>
+<p class="pied-etat">L’application est en préparation pour iPhone et Android.</p></div>
+<nav class="pied-colonne" aria-label="Découvrir"><p class="pied-titre">Découvrir</p><ul><li><a href="/">Accueil</a></li><li><a href="/fonctionnalites/">Fonctionnalités</a></li><li><a href="/aide/">Aide</a></li><li><a href="/sources/">Sources</a></li></ul></nav>
+<nav class="pied-colonne" aria-label="Informations légales"><p class="pied-titre">Informations légales</p><ul><li><a href="/confidentialite/">Confidentialité</a></li><li><a href="/conditions/">Conditions</a></li><li><a href="/supprimer-mon-compte/">Supprimer mon compte</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
+<nav class="pied-colonne langues-pied" aria-label="Langue"><p class="pied-titre">Langue</p><div class="langues"><span class="langue-actuelle" aria-current="true">Français</span><a href="/en/" lang="en" hreflang="en">English</a><a href="/es/" lang="es" hreflang="es">Español</a></div></nav>
+</div>
+<div class="cadre pied-notes"><p>Les cartes et les fiches viennent de sources ouvertes (OpenStreetMap et autres)&nbsp;: voir la page <a href="/sources/">Sources</a>.</p></div></footer>
 </body></html>

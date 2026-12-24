@@ -1,0 +1,19 @@
+# En-têtes pour Cloudflare Pages (et les hébergeurs qui lisent ce format). GitHub Pages ne lit pas ce fichier :
+# la politique de contenu est aussi écrite dans chaque page (balise meta).
+/*
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), browsing-topics=()
+  Cross-Origin-Opener-Policy: same-origin
+  Strict-Transport-Security: max-age=31536000
+
+/polices/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/*
+  Cache-Control: public, max-age=2592000
+
+/captures/*
+  Cache-Control: public, max-age=2592000
