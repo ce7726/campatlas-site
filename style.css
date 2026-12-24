@@ -138,6 +138,7 @@ summary::-webkit-details-marker{display:none}
 .hero .chapeau{color:var(--texte)}
 .etat{display:flex;gap:.7rem;max-width:34rem;margin-top:1.25rem;padding:.8rem 1rem;border-radius:.9rem;background:rgba(var(--voile),.82);box-shadow:inset 0 0 0 1.5px var(--contour);font-size:1rem;line-height:1.5}
 .etat::before{content:"";flex:none;width:.65rem;height:.65rem;margin-top:.45rem;border-radius:50%;background:var(--braise)}
+.essai-note{max-width:34rem;margin-top:.9rem;font-size:1rem;line-height:1.5}
 @media (min-width:62rem){
   .hero{display:grid;min-height:42rem;min-height:max(36rem,min(84svh,48rem))}
   .hero-photo,.hero-cadre{grid-area:1/1}
